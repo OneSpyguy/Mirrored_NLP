@@ -1,6 +1,6 @@
 #include <iostream>
 #include <string>
-#include "hash_table.cpp"
+#include "../hash-graph/hash_table.cpp"
 
 using namespace std;
 
