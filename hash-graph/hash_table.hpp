@@ -3,7 +3,6 @@
 #include <string>
 #include <vector>
 #include <unordered_map>
-#include "hash_table.hpp"
 
 using namespace std;
 
