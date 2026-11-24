@@ -1,18 +1,36 @@
 #include <iostream>
 #include <string>
-#include <cmath>
+#include <vector>
+#include <unordered_map>
 #include "hash_table.hpp"
 
 using namespace std;
 
-class HashTable {
-private:
-    int buckets;
-    int bucket_size;
-public:
 
-};
+// Default Constructors
+HashTable::HashTable() = default;
 
-struct Token {
-    int weight;
-};
+// Modifiers
+void HashTable::insert_tokens(const vector<string>& tokens) {
+    for (const string& token : tokens) {
+        if (freq_map.find(token) == freq_map.end())
+            unique_tokens++;
+        freq_map[token]++;
+    }
+}
+
+int HashTable::count(string& token) const {
+    auto it = freq_map.find(token);
+    if (it != freq_map.end())
+        return it->second;
+    return 0;
+}
+
+// Getters
+int HashTable::get_unique_tokens() {
+    return unique_tokens;
+}
+
+int HashTable::get_total_tokens() const {
+    return freq_map.size();
+}
