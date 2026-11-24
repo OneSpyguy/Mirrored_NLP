@@ -15,6 +15,6 @@ public:
     HashTable();
     void insert_tokens(const vector<string>& tokens);
     int count(string& token) const;
-    int get_unique_tokens();
-    int get_total_tokens() const;
+    int get_unique_tokens() const;
+    size_t get_total_tokens() const;
 };

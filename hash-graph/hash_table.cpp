@@ -27,10 +27,10 @@ int HashTable::count(string& token) const {
 }
 
 // Getters
-int HashTable::get_unique_tokens() {
+int HashTable::get_unique_tokens() const {
     return unique_tokens;
 }
 
-int HashTable::get_total_tokens() const {
+size_t HashTable::get_total_tokens() const {
     return freq_map.size();
 }
