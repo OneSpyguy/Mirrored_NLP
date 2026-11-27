@@ -2,16 +2,16 @@
 #include <string>
 #include <vector>
 #include <unordered_map>
-#include "hash_table.hpp"
+#include "frequency_map.hpp"
 
 using namespace std;
 
 
 // Default Constructors
-HashTable::HashTable() = default;
+FreqMap::FreqMap() = default;
 
 // Modifiers
-void HashTable::insert_tokens(const vector<string>& tokens) {
+void FreqMap::insert_tokens(const vector<string>& tokens) {
     for (const string& token : tokens) {
         if (freq_map.find(token) == freq_map.end())
             unique_tokens++;
@@ -19,7 +19,7 @@ void HashTable::insert_tokens(const vector<string>& tokens) {
     }
 }
 
-int HashTable::count(const string& token) const {
+int FreqMap::count(const string& token) const {
     auto it = freq_map.find(token);
     if (it != freq_map.end())
         return it->second;
@@ -27,10 +27,10 @@ int HashTable::count(const string& token) const {
 }
 
 // Getters
-int HashTable::get_unique_tokens() const {
+int FreqMap::get_unique_tokens() const {
     return unique_tokens;
 }
 
-size_t HashTable::get_total_tokens() const {
+size_t FreqMap::get_total_tokens() const {
     return freq_map.size();
 }

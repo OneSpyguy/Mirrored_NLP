@@ -6,7 +6,7 @@
 
 using namespace std;
 
-double hash_table_log_score(const HashTable& map, const vector<string>& tokens, double balanced_prob = 0.5) {
+double NaiveBayesEngine::log_score(const FreqMap& map, const vector<string>& tokens, double balanced_prob = 0.5) {
     if (tokens.empty()) return 0.0;
     int N = map.get_total_tokens(); // N -> total data point input
     size_t V = map.get_unique_tokens(); // |V| -> # of vertices in hash table graph

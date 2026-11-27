@@ -6,12 +6,12 @@
 
 using namespace std;
 
-class HashTable {
+class FreqMap {
 private:
     unordered_map <string, int> freq_map;
     int unique_tokens = 0;
 public:
-    HashTable();
+    FreqMap();
     void insert_tokens(const vector<string>& tokens);
     int count(const string& token) const;
     int get_unique_tokens() const;

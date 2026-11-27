@@ -1,14 +1,14 @@
 #include <iostream>
 #include <string>
 #include <sstream>
-#include "../hash-graph/hash_table.cpp"
-#include "../tokenizer/tokenizer.hpp"
+#include "../bayes-theorum/frequency_map.cpp"
+#include "../bayes-theorum/tokenizer.hpp"
 
 using namespace std;
 
 int main() {
     cout << "Welcome to the Mirrored NLP Plaigarism Checker!";
-    cout << "\n1.) Train the algorithm\n2.) Check a document\n3.) Check an input";
+    cout << "\n1.) Train algorithms\n2.) Check a document\n3.) Check an input";
     int input;
     cin >> input;
     if (input == 1) {
