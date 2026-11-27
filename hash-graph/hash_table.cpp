@@ -19,7 +19,7 @@ void HashTable::insert_tokens(const vector<string>& tokens) {
     }
 }
 
-int HashTable::count(string& token) const {
+int HashTable::count(const string& token) const {
     auto it = freq_map.find(token);
     if (it != freq_map.end())
         return it->second;
