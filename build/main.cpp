@@ -2,7 +2,7 @@
 #include <string>
 #include <sstream>
 #include "../bayes-theorum/frequency_map.cpp"
-#include "../bayes-theorum/tokenizer.hpp"
+#include "../tokenizer/tokenizer.hpp"
 
 using namespace std;
 

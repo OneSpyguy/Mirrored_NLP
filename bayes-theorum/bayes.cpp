@@ -12,10 +12,10 @@ double NaiveBayesEngine::log_score(const FreqMap& map, const vector<string>& tok
     size_t V = map.get_unique_tokens(); // |V| -> # of vertices in hash table graph
     double denominator = double(N + V); // compute laplace denominator (N + V)
     double log_prob = log(balanced_prob); // initialize probability product (log-sum) with 50/50
-    for (const string& token : tokens) {
-        int word_count = map.count(token);
-        double p_token = double(word_count + 1) / denominator; //calculate laplace-smoothed token probability -> P(token | C)
-        log_prob += log(p_token); // add token's probability to the running probability product (log-sum)
+    for (auto it = map.begin(); it != map.end(); it++) { // O(|V|)
+        int word_count = map.count(it->first);
+        double token_prob = double(word_count + 1) / denominator; //calculate laplace-smoothed token probability -> P(token | C)
+        log_prob += log(token_prob); // add token's probability to the running probability product (log-sum)
     }
     return log_prob; // return total probability
 }
