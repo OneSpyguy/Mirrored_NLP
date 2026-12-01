@@ -8,9 +8,9 @@ using namespace std;
 
 class FreqMap {
 private:
-    unordered_map <string, int> freq_map;
     int unique_tokens = 0;
 public:
+    unordered_map <string, int> freq_map;
     FreqMap();
     void insert_tokens(const vector<string>& tokens);
     int count(const string& token) const;
