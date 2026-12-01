@@ -1,0 +1,9 @@
+mirrored_nlp
+tests_runner
+*.exe
+*.o
+build/
+cmake-build-*/
+.idea/
+.vscode/
+__pycache__/
