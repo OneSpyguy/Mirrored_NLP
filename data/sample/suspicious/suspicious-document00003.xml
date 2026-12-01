@@ -1,0 +1,3 @@
+<document reference="suspicious-document00003.txt">
+<feature name="plagiarism" type="artificial" obfuscation="none" this_offset="0" this_length="0" source_reference="source-document00002.txt" source_offset="0" source_length="0" />
+</document>
