@@ -4,5 +4,5 @@
 using namespace std;
 
 struct NaiveBayesEngine {
-    double log_score(const FreqMap& map, const vector<string>& tokens, double prior_prob = 0.5);
+    double log_score(const FreqMap& map, const vector<string>& tokens, double balanced_prob = 0.5);
 };
