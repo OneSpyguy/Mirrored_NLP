@@ -1,0 +1,1 @@
+Data structures matter for performance. A hash function turns each key into an index, so the table can jump straight to the bucket where the key should live instead of scanning every element. As the table fills up, collisions become more frequent, so most implementations track the load factor and resize the array when it grows too large. That is why our project relies on hashing.

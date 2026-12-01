@@ -1,0 +1,7 @@
+document,label,coverage,markov_flag,bayes_plagiarized_log,bayes_original_log,bayes_flag
+suspicious-document00003.txt,plagiarized,0.784615,1,-369.652,-386.569,1
+suspicious-document00004.txt,original,0.0149254,0,-418.958,-405.293,0
+suspicious-document00007.txt,plagiarized,0.704918,1,-350.675,-365.63,1
+suspicious-document00008.txt,original,0.0344828,0,-359.32,-341.602,0
+suspicious-document00011.txt,plagiarized,0.925926,1,-291.709,-313.609,1
+suspicious-document00012.txt,original,0.0566038,0,-333.155,-325.678,0
