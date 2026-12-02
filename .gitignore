@@ -7,4 +7,3 @@ cmake-build-*/
 .idea/
 .vscode/
 __pycache__/
-data/pan*/
